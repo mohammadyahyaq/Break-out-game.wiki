@@ -1,2 +1,2 @@
 Breakout Game
-![The game screenshot](https://drive.google.com/file/d/1G8QV6SslIvMv01pvzEpRm0CvaceJ2j9d/view?usp=sharing)
+![project pic](https://user-images.githubusercontent.com/55589874/81896514-6f7c5c00-95bd-11ea-8686-420d6e576985.jpeg)
